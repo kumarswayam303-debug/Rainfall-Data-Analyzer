@@ -1,4 +1,9 @@
-#!/usr/bin/env python3
+#Name = Swayam Kumar
+#email = swayam.kumar@rungta.org   
+#erp = RU-26-02601
+#section = B3
+#Ps no. = 15
+
 """Rainfall Data Analyzer - analyze monthly rainfall stored in a CSV file."""
 
 from pathlib import Path
