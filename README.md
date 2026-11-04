@@ -57,7 +57,13 @@ Full month names and common abbreviations are accepted. Multiple rows for the sa
 - Population standard deviation: 62.36 mm
 - Heavy-rainfall months (>200 mm): Jul, Aug
 
+
 ## Notes
 - Standard deviation uses NumPy's population standard deviation (`np.std`, `ddof=0`), as required.
 - The heavy-rainfall condition is strictly `> 200 mm`; exactly 200 mm is not classified as heavy.
 - Invalid data rows are skipped, not treated as zero.
+
+Project Mentor
+Mentored by: Mr. Satyaprakash Sethy
+GitHub: @SATYAPRAKASHSETHY
+Role: Python Mentor / Technical Guide
